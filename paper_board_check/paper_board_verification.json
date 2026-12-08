@@ -1,0 +1,32 @@
+[
+  {
+    "file": "board_1796703453471920700.png",
+    "paper_board_center_in_camera_mm": [
+      -46.68667813470575,
+      32.02944625195188,
+      191.25276205819299
+    ],
+    "paper_board_normal_inclination_deg": 10.960218101178066,
+    "reprojection_rms_px": 0.8723649978637695
+  },
+  {
+    "file": "board_1796703479857474600.png",
+    "paper_board_center_in_camera_mm": [
+      113.55011610278649,
+      15.362179192730139,
+      218.48037784452964
+    ],
+    "paper_board_normal_inclination_deg": 3.9924354537737594,
+    "reprojection_rms_px": 1.434757947921753
+  },
+  {
+    "file": "board_1796703520620066800.png",
+    "paper_board_center_in_camera_mm": [
+      32.3777440246467,
+      32.629826029375465,
+      160.292375855456
+    ],
+    "paper_board_normal_inclination_deg": 14.291142523020138,
+    "reprojection_rms_px": 1.676705241203308
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "image_size_px": {
+    "width": 640,
+    "height": 480
+  },
+  "checkerboard_inner_corners": [
+    9,
+    6
+  ],
+  "square_size_mm": 17.4,
+  "views_used": 19,
+  "omitted_views": [],
+  "camera_matrix": [
+    [
+      421.3079915703622,
+      0.0,
+      302.9519014092829
+    ],
+    [
+      0.0,
+      427.40927752964683,
+      176.61687512332077
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_model": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "k3"
+  ],
+  "distortion_coefficients": [
+    -0.10388812486635446,
+    0.3543290858198064,
+    -0.014001477308047386,
+    -0.010819571341305055,
+    -0.29953065764728337
+  ],
+  "reprojection_rms_px": 1.3457924691352041,
+  "corner_bounds_px": {
+    "min_xy": [
+      86.2681655883789,
+      61.14297103881836
+    ],
+    "max_xy": [
+      573.15576171875,
+      361.88128662109375
+    ]
+  },
+  "per_view": [
+    {
+      "file": "board_1796703453471920700.png",
+      "reprojection_rms_px": 0.7644409537315369
+    },
+    {
+      "file": "board_1796703463802677500.png",
+      "reprojection_rms_px": 0.770381510257721
+    },
+    {
+      "file": "board_1796703471672133200.png",
+      "reprojection_rms_px": 0.6467809677124023
+    },
+    {
+      "file": "board_1796703475288712800.png",
+      "reprojection_rms_px": 0.7812145352363586
+    },
+    {
+      "file": "board_1796703479857474600.png",
+      "reprojection_rms_px": 0.8811574578285217
+    },
+    {
+      "file": "board_1796703484156234900.png",
+      "reprojection_rms_px": 1.2813135385513306
+    },
+    {
+      "file": "board_1796703488204377400.png",
+      "reprojection_rms_px": 2.359760046005249
+    },
+    {
+      "file": "board_1796703490482111000.png",
+      "reprojection_rms_px": 2.6125564575195312
+    },
+    {
+      "file": "board_1796703504433721000.png",
+      "reprojection_rms_px": 0.8061808347702026
+    },
+    {
+      "file": "board_1796703508830611100.png",
+      "reprojection_rms_px": 0.9186369776725769
+    },
+    {
+      "file": "board_1796703510254220600.png",
+      "reprojection_rms_px": 1.0160282850265503
+    },
+    {
+      "file": "board_1796703512101123600.png",
+      "reprojection_rms_px": 0.9948187470436096
+    },
+    {
+      "file": "board_1796703512993049000.png",
+      "reprojection_rms_px": 1.1934000253677368
+    },
+    {
+      "file": "board_1796703514260670000.png",
+      "reprojection_rms_px": 1.1644246578216553
+    },
+    {
+      "file": "board_1796703514750965100.png",
+      "reprojection_rms_px": 1.2968707084655762
+    },
+    {
+      "file": "board_1796703515332157700.png",
+      "reprojection_rms_px": 1.5772144794464111
+    },
+    {
+      "file": "board_1796703516414859900.png",
+      "reprojection_rms_px": 1.6828505992889404
+    },
+    {
+      "file": "board_1796703520620066800.png",
+      "reprojection_rms_px": 1.392430067062378
+    },
+    {
+      "file": "board_1796703523960004100.png",
+      "reprojection_rms_px": 1.468733787536621
+    }
+  ]
+}

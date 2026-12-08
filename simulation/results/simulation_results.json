@@ -1,0 +1,47 @@
+{
+  "camera_model": "Ideal pinhole camera using the fitted intrinsic matrix",
+  "rendered_distortion_coefficients": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_size_px": [
+    640,
+    480
+  ],
+  "square_mm": 17.4,
+  "views": [
+    {
+      "view": 1,
+      "true_center_depth_mm": 240,
+      "estimated_center_depth_mm": 239.9634864818897,
+      "true_tilt_deg": 12.206555615733695,
+      "estimated_tilt_deg": 12.23898882150922,
+      "center_error_mm": 0.20299750171304662,
+      "tilt_error_deg": 0.032433205775525664,
+      "reprojection_rms_px": 0.15584744524846517
+    },
+    {
+      "view": 2,
+      "true_center_depth_mm": 315,
+      "estimated_center_depth_mm": 314.912421488278,
+      "true_tilt_deg": 23.41593188005038,
+      "estimated_tilt_deg": 23.38815193522278,
+      "center_error_mm": 0.27016043728935674,
+      "tilt_error_deg": 0.027779944827599934,
+      "reprojection_rms_px": 0.13673096077982355
+    },
+    {
+      "view": 3,
+      "true_center_depth_mm": 390,
+      "estimated_center_depth_mm": 389.79131860743917,
+      "true_tilt_deg": 28.5634859612481,
+      "estimated_tilt_deg": 28.505774414306707,
+      "center_error_mm": 0.3376174086567606,
+      "tilt_error_deg": 0.05771154694139469,
+      "reprojection_rms_px": 0.1542708602477886
+    }
+  ]
+}

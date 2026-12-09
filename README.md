@@ -1,6 +1,6 @@
 # ROBOMINI 第 3 项 · 相机标定与棋盘位姿验证
 
-[观看 31 秒实拍与仿真演示](checkerboard_pose_review.mp4) · [查看仿真数据](simulation/results/simulation_results.json)
+[观看 31 秒实拍与仿真演示](checkerboard_pose_review.mp4) · [查看仿真数据](simulation/results/simulation_results.json) · [画面与输出对照表](evidence_index.md)
 
 ![虚拟棋盘仿真视角与结果对照](simulation/results/view_03.png)
 

@@ -1,8 +1,10 @@
-# ROBOMINI 第 3 项 · 虚拟棋盘位姿演示
+# ROBOMINI 第 3 项 · 相机标定与棋盘位姿验证
 
-[观看 15 秒仿真视频](simulation/results/simulated_board_pose_demo.mp4) · [查看仿真数据](simulation/results/simulation_results.json)
+[观看 31 秒实拍与仿真演示](checkerboard_pose_review.mp4) · [查看仿真数据](simulation/results/simulation_results.json)
 
 ![虚拟棋盘仿真视角与结果对照](simulation/results/view_03.png)
+
+展示视频先给出实拍棋盘的留出照片、角点拟合和误差，再展示三个带预设真值的虚拟棋盘视角。正式目标的位姿及题面要求的转角结果仍待补。
 
 ## 仿真位姿验证
 

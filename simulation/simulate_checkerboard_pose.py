@@ -14,11 +14,18 @@ VIEWS = (
     ((0, 6, 390), (-23, 17, -10)),
 )
 DISTORTION = np.zeros(5)
+HALF_TURN_ABOUT_BOARD_NORMAL = np.diag([-1, -1, 1])
 
 
 def inclination(rotation):
     transform, _ = cv2.Rodrigues(rotation)
     return float(np.degrees(np.arccos(np.clip(abs(transform[2, 2]), 0, 1))))
+
+
+def rotation_distance_degrees(first, second):
+    relative = first @ second.T
+    cosine = np.clip((np.trace(relative) - 1) / 2, -1, 1)
+    return float(np.degrees(np.arccos(cosine)))
 
 
 def draw_board(image_size, camera, square_mm, rotation, translation):
@@ -103,9 +110,20 @@ def main():
             true_tilt = inclination(rotation)
             projected, _ = cv2.projectPoints(points, recovered_rotation, recovered_translation, camera, DISTORTION)
             residual = (projected - detected).reshape(-1, 2)
+            direct_rotation_error = rotation_distance_degrees(recovered_transform, transform)
+            reversed_rotation_error = rotation_distance_degrees(
+                recovered_transform @ HALF_TURN_ABOUT_BOARD_NORMAL, transform
+            )
+            symmetry_adjusted_error = min(direct_rotation_error, reversed_rotation_error)
 
             case = {"view": index, "true_center_depth_mm": true_center[2],
                     "estimated_center_depth_mm": float(recovered_center[2]),
+                    "true_center_xyz_mm": list(true_center),
+                    "estimated_center_xyz_mm": recovered_center.tolist(),
+                    "true_board_rotation_vector_rad": rotation.tolist(),
+                    "estimated_board_rotation_vector_rad": recovered_rotation.ravel().tolist(),
+                    "board_rotation_error_deg": direct_rotation_error,
+                    "rotation_error_up_to_checkerboard_symmetry_deg": symmetry_adjusted_error,
                     "true_tilt_deg": true_tilt, "estimated_tilt_deg": recovered_tilt,
                     "center_error_mm": float(np.linalg.norm(recovered_center - true_center)),
                     "tilt_error_deg": abs(recovered_tilt - true_tilt),
@@ -122,6 +140,9 @@ def main():
         writer.release()
 
     report = {"camera_model": "Ideal pinhole camera using the fitted intrinsic matrix",
+              "position_reference": "Checkerboard center in the camera coordinate frame",
+              "orientation_reference": "Rotation of the checkerboard axes into the camera coordinate frame",
+              "orientation_ambiguity": "The unmarked board has a 180-degree in-plane symmetry",
               "rendered_distortion_coefficients": DISTORTION.tolist(),
               "image_size_px": list(image_size), "square_mm": square_mm, "views": results}
     (args.output / "simulation_results.json").write_text(

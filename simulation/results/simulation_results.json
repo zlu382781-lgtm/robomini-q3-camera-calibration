@@ -1,5 +1,8 @@
 {
   "camera_model": "Ideal pinhole camera using the fitted intrinsic matrix",
+  "position_reference": "Checkerboard center in the camera coordinate frame",
+  "orientation_reference": "Rotation of the checkerboard axes into the camera coordinate frame",
+  "orientation_ambiguity": "The unmarked board has a 180-degree in-plane symmetry",
   "rendered_distortion_coefficients": [
     0.0,
     0.0,
@@ -17,6 +20,28 @@
       "view": 1,
       "true_center_depth_mm": 240,
       "estimated_center_depth_mm": 239.9634864818897,
+      "true_center_xyz_mm": [
+        -28,
+        20,
+        240
+      ],
+      "estimated_center_xyz_mm": [
+        -28.152803579926328,
+        19.871447230062337,
+        239.9634864818897
+      ],
+      "true_board_rotation_vector_rad": [
+        0.12217304763960307,
+        0.17453292519943295,
+        0.0
+      ],
+      "estimated_board_rotation_vector_rad": [
+        -0.27407785849741706,
+        0.19236921623143433,
+        -3.1232137676810066
+      ],
+      "board_rotation_error_deg": 179.97101949215246,
+      "rotation_error_up_to_checkerboard_symmetry_deg": 0.04521334325637166,
       "true_tilt_deg": 12.206555615733695,
       "estimated_tilt_deg": 12.23898882150922,
       "center_error_mm": 0.20299750171304662,
@@ -27,6 +52,28 @@
       "view": 2,
       "true_center_depth_mm": 315,
       "estimated_center_depth_mm": 314.912421488278,
+      "true_center_xyz_mm": [
+        31,
+        27,
+        315
+      ],
+      "estimated_center_xyz_mm": [
+        30.83143817228906,
+        26.807896964106007,
+        314.912421488278
+      ],
+      "true_board_rotation_vector_rad": [
+        0.2617993877991494,
+        -0.3141592653589793,
+        0.12217304763960307
+      ],
+      "estimated_board_rotation_vector_rad": [
+        0.4719185047639551,
+        0.39175244082574817,
+        -2.9575498998776997
+      ],
+      "board_rotation_error_deg": 179.9970241607186,
+      "rotation_error_up_to_checkerboard_symmetry_deg": 0.0534712876344085,
       "true_tilt_deg": 23.41593188005038,
       "estimated_tilt_deg": 23.38815193522278,
       "center_error_mm": 0.27016043728935674,
@@ -37,6 +84,28 @@
       "view": 3,
       "true_center_depth_mm": 390,
       "estimated_center_depth_mm": 389.79131860743917,
+      "true_center_xyz_mm": [
+        0,
+        6,
+        390
+      ],
+      "estimated_center_xyz_mm": [
+        -0.205618042658827,
+        5.8321941253706235,
+        389.79131860743917
+      ],
+      "true_board_rotation_vector_rad": [
+        -0.4014257279586958,
+        0.29670597283903605,
+        -0.17453292519943295
+      ],
+      "estimated_board_rotation_vector_rad": [
+        0.43705733721089535,
+        0.5892916879189364,
+        2.8767962501538236
+      ],
+      "board_rotation_error_deg": 179.98698040790174,
+      "rotation_error_up_to_checkerboard_symmetry_deg": 0.07397192424117291,
       "true_tilt_deg": 28.5634859612481,
       "estimated_tilt_deg": 28.505774414306707,
       "center_error_mm": 0.3376174086567606,
